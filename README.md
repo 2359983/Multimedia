@@ -41,3 +41,9 @@ Durant ce cours, j'ai exploré différentes notions et réalisé des exercices p
 
 ## Cours 12: mercredi 18 novembre,
 Durant ce cours, j'ai effectué la remise de mon Travail pratique 3 (TP3), que j'avais réalisé la semaine précédente. Ce travail portait sur l'intégration du son à une image. J'ai pu mettre en pratique les notions vues lors du cours précédent et découvrir comment le son peut être utilisé pour rendre une création plus vivante et intéressante.
+
+## Cours 13: mercredi 25 novembre,
+Je n'étais pas présente durant ce cours.
+
+## Cours 14 : mercredi 2 décembre,
+Durant ce cours, j'ai commencé la Réalisation de mon Travail Pratique 4, l'évaluation finale.
