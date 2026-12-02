@@ -6,7 +6,11 @@ Le projet consiste à réaliser une vidéo présentant les 26 lettres de l’alp
 ## Présentation visuelle
 Une lettre par image.
 Le prénom correspondant à la lettre.
+
 Un arrière-plan simple et coloré.
+
 Une police d’écriture uniforme et facilement lisible.
+
 Des transitions douces entre chaque lettre.
+
 Un format horizontal de 1280 × 720 pixels.
