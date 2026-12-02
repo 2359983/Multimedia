@@ -22,7 +22,6 @@ Durée totale : 1 min 28 secondes
 ## Objectif du projet
 * Transformer un concept simple en une création artistique.
 * Explorer la relation entre le son, les couleurs, le texte et le mouvement.
-* Créer une vidéo dynamique, harmonieuse et agréable à regarder.
-* Maintenir l'attention du spectateur grâce à la variété des éléments visuels.
+* Créer une vidéo harmonieuse et agréable à regarder.
 * Développer ma créativité et mes compétences en montage vidéo.
 * Créer une continuité visuelle et sonore du début à la fin.
