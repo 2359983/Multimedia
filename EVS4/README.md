@@ -12,7 +12,7 @@ Le projet consiste à réaliser une vidéo présentant les 26 lettres de l’alp
 * Un format horizontal de 1280 × 720 pixels.
 
 ## Aspect sonore
-Une musique de fond accompagnera la vidéo du début à la fin. Il serait également possible d'ajouter une narration prononçant chaque lettre et chaque prénom.
+L’aspect sonore de mon projet sera principalement composé de ma propre voix. Je vais prononcer chaque prénom féminin et masculin au moment où il apparaîtra à l’écran.
 
 ## Durée de la vidéo
 Durée totale : 1 min 28 secondes
