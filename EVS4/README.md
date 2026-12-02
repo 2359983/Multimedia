@@ -20,24 +20,9 @@ Le projet consiste à réaliser une vidéo présentant les 26 lettres de l’alp
 Une musique de fond accompagnera la vidéo du début à la fin. Il serait également possible d'ajouter une narration prononçant chaque lettre et chaque prénom.
 
 ## Durée de la vidéo
-Élément
 
-Durée
+* 26 lettres (3 secondes chacune) 1 min 18 secondes
 
-Introduction
+* Conclusion 10 secondes
 
-3 secondes
-
-26 lettres (3 secondes chacune)
-
-78 secondes
-
-Conclusion
-
-3 secondes
-
-Durée totale
-
-1 min 24 s
-
-5. Exemple du déroulement
+Durée totale : 1 min 28 secondes
