@@ -28,4 +28,9 @@ Une musique de fond accompagnera la vidéo du début à la fin. Il serait égale
 Durée totale : 1 min 28 secondes
 
 ## Objectif du projet
-Créer une vidéo éducative, simple et agréable à regarder, permettant de découvrir l’alphabet à travers différents prénoms. Le projet combine le montage vidéo, les couleurs, le texte, les transitions et le son.
+* Transformer un concept simple en une création artistique.
+* Explorer la relation entre le son, les couleurs, le texte et le mouvement.
+* Créer une vidéo dynamique, harmonieuse et agréable à regarder.
+* Maintenir l'attention du spectateur grâce à la variété des éléments visuels.
+* Développer ma créativité et mes compétences en montage vidéo.
+* Créer une continuité visuelle et sonore du début à la fin.
