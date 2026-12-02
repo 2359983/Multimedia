@@ -17,7 +17,6 @@ Une musique de fond accompagnera la vidéo du début à la fin. Il serait égale
 ## Durée de la vidéo
 Durée totale : 1 min 28 secondes
 * 26 lettres (3 secondes chacune) : 1 min 18 secondes
-
 * Conclusion: 10 secondes
 
 ## Objectif du projet
