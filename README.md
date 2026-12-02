@@ -46,4 +46,4 @@ Durant ce cours, j'ai effectué la remise de mon Travail pratique 3 (TP3), que j
 Je n'étais pas présente durant ce cours.
 
 ## Cours 14 : mercredi 2 décembre,
-Durant ce cours, j'ai commencé la Réalisation de mon Travail Pratique 4, l'évaluation finale.
+Durant ce cours, j'ai commencé la Réalisation de mon Travail Pratique 4, l'évaluation finale. J'ai choisi de prendre les lettres de l'alphabet et ensuite alterner les couleurs bleu et rose en donnant un prénom de garçon et de fille.
