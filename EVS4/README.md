@@ -4,13 +4,17 @@
 Le projet consiste à réaliser une vidéo présentant les 26 lettres de l’alphabet, de A à Z. Chaque lettre sera accompagnée d’un prénom, en alternant entre un prénom féminin et un prénom masculin.
 
 ## Présentation visuelle
-Une lettre par image.
-Le prénom correspondant à la lettre.
+* Une lettre par image.
 
-Un arrière-plan simple et coloré.
+* Le prénom correspondant à la lettre.
 
-Une police d’écriture uniforme et facilement lisible.
+* Un arrière-plan simple et coloré.
 
-Des transitions douces entre chaque lettre.
+* Une police d’écriture uniforme et facilement lisible.
 
-Un format horizontal de 1280 × 720 pixels.
+* Des transitions douces entre chaque lettre.
+
+* Un format horizontal de 1280 × 720 pixels.
+
+## Aspect sonore
+Une musique de fond accompagnera la vidéo du début à la fin. Il serait également possible d'ajouter une narration prononçant chaque lettre et chaque prénom.
