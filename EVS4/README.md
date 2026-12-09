@@ -41,7 +41,7 @@ Ursula,
 Victor,
 Wendy,
 Xavier ,
-Yasmine,
+Yasmine et
 Zachary.
 
 ## Durée de la vidéo
