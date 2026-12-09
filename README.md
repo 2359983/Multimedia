@@ -49,4 +49,4 @@ Je n'étais pas présente durant ce cours.
 Durant ce cours, j'ai commencé la Réalisation de mon Travail Pratique 4, l'évaluation finale. J'ai choisi de prendre les lettres de l'alphabet et ensuite alterner les couleurs bleu et rose en donnant un prénom de garçon et de fille.
 
 ## Cours 15: mercredi 09 décmebre,
-Durant ce cours, j'ai effectué la Remise de mon Travail Final ESV4. Pour réaliser le projet, j'ai utilisé les lettres de l'alphabet et ensuite alterner les couleurs bleu et rose en donnant un prénom de garçon et de fille dans le logiciel Kdenlive. J'Ai rajoiter du son par dessu en 
+Durant ce cours, j'ai effectué la Remise de mon Travail Final ESV4. Pour réaliser le projet, j'ai utilisé les lettres de l'alphabet et ensuite alterner les couleurs bleu et rose en donnant un prénom de garçon et de fille dans le logiciel Kdenlive. J'ai aussi ajouter un aspect sonore dans mon projet principalement composé de ma propre voix. Je vais prononcer chaque prénom féminin et masculin au moment où il apparaîtra à l’écran.
