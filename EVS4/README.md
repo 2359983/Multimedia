@@ -15,32 +15,32 @@ Le projet consiste à réaliser une vidéo présentant les 26 lettres de l’alp
 L’aspect sonore de mon projet sera principalement composé de ma propre voix. Je vais prononcer chaque prénom féminin et masculin au moment où il apparaîtra à l’écran.
 
 ## Prénoms
-*Alice
-*Benjamin
-*Chloé
-*Dylan
-*Emma
-*Félix
-*Gabrielle
-*Hugo
-*Isabelle
-*Jacob
-*Katherine
-*Liam
-*Mia
-*Nathan
-*Olivia
-*Philippe
-*Quinn
-*Raphaël
-*Sarah
-*Thomas
-*Ursula
-*Victor
-*Wendy
-*Xavier
-*Yasmine
-*Zachary
+Alice
+Benjamin
+Chloé
+Dylan
+Emma
+Félix
+Gabrielle
+Hugo
+Isabelle
+Jacob
+Katherine
+Liam
+Mia
+Nathan
+Olivia
+Philippe
+Quinn
+Raphaël
+Sarah
+Thomas
+Ursula
+Victor
+Wendy
+Xavier 
+Yasmine
+Zachary
 
 ## Durée de la vidéo
 Durée totale : 1 min 28 secondes
