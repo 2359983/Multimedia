@@ -19,28 +19,28 @@ L’aspect sonore de mon projet sera principalement composé de ma propre voix. 
 *Benjamin
 *Chloé
 *Dylan
-*E – Emma
-*F – Félix
-*G – Gabrielle
-*H – Hugo
-*I – Isabelle
-*J – Jacob
-*K – Katherine
-*L – Liam
-*M – Mia
-*N – Nathan
-*O – Olivia
-*P – Philippe
-*Q – Quinn
-*R – Raphaël
-*S – Sarah
-*T – Thomas
-*U – Ursula
-*V – Victor
-*W – Wendy
-*X – Xavier
-*Y – Yasmine
-*Z – Zachary
+*Emma
+*Félix
+*Gabrielle
+*Hugo
+*Isabelle
+*Jacob
+*Katherine
+*Liam
+*Mia
+*Nathan
+*Olivia
+*Philippe
+*Quinn
+*Raphaël
+*Sarah
+*Thomas
+*Ursula
+*Victor
+*Wendy
+*Xavier
+*Yasmine
+*Zachary
 
 ## Durée de la vidéo
 Durée totale : 1 min 28 secondes
