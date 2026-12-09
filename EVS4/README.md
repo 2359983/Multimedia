@@ -14,6 +14,34 @@ Le projet consiste à réaliser une vidéo présentant les 26 lettres de l’alp
 ## Aspect sonore
 L’aspect sonore de mon projet sera principalement composé de ma propre voix. Je vais prononcer chaque prénom féminin et masculin au moment où il apparaîtra à l’écran.
 
+## Prénoms
+*A – Alice
+*B – Benjamin
+*C – Chloé
+*D – Dylan
+*E – Emma
+*F – Félix
+*G – Gabrielle
+*H – Hugo
+*I – Isabelle
+*J – Jacob
+*K – Katherine
+*L – Liam
+*M – Mia
+*N – Nathan
+*O – Olivia
+*P – Philippe
+*Q – Quinn
+*R – Raphaël
+*S – Sarah
+*T – Thomas
+*U – Ursula
+*V – Victor
+*W – Wendy
+*X – Xavier
+*Y – Yasmine
+*Z – Zachary
+
 ## Durée de la vidéo
 Durée totale : 1 min 28 secondes
 * 26 lettres (3 secondes chacune) : 1 min 18 secondes
