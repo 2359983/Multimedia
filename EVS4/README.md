@@ -1,5 +1,7 @@
 # Projet final ESV4- L'alphabet des prénoms.
 
+https://github.com/user-attachments/assets/077d727a-4d38-48af-a891-407b51bb95ca
+
 ## Concept du projet
 Le projet consiste à réaliser une vidéo présentant les 26 lettres de l’alphabet, de A à Z. Chaque lettre sera accompagnée d’un prénom, en alternant entre un prénom féminin et un prénom masculin. Mon intention est de créer une vidéo est de faire découvrir les lettres de l’alphabet de manière amusante et originale en associant chaque lettre à un prénom. J'ai exploré l’utilisation de couleurs, d’animations simples et de sons. 
  
